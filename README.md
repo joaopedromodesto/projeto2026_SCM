@@ -3,3 +3,4 @@ Projeto criado para a aula prática de Gerenciamento de Configuração (Projeto 
 
 Artefatos:
 - `nova_funcionalidade.py`: cálculo de produtividade por hectare de um talhão.
+atualizado pelo gitbash
